@@ -1,0 +1,29 @@
+📊 CRIME DATA ANALYSIS SUMMARY
+
+Total Rows: 1004991
+Total Columns: 28
+
+COLUMN NAMES:
+DR_NO, Date Rptd, DATE OCC, TIME OCC, AREA, AREA NAME, Rpt Dist No, Part 1-2, Crm Cd, Crm Cd Desc, Mocodes, Vict Age, Vict Sex, Vict Descent, Premis Cd, Premis Desc, Weapon Used Cd, Weapon Desc, Status, Status Desc, Crm Cd 1, Crm Cd 2, Crm Cd 3, Crm Cd 4, LOCATION, Cross Street, LAT, LON
+
+
+🔍 DATA QUALITY CHECKS:
+Missing Values:
+Mocodes            151619
+Vict Sex           144644
+Vict Descent       144656
+Premis Cd              16
+Premis Desc           588
+Weapon Used Cd     677744
+Weapon Desc        677744
+Status                  1
+Crm Cd 1               11
+Crm Cd 2           935831
+Crm Cd 3          1002677
+Crm Cd 4          1004927
+Cross Street       850755
+
+Duplicate Rows: 0
+
+
+📈 QUICK INSIGHTS:
