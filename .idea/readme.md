@@ -1,0 +1,4 @@
+
+
+This project focuses on analyzing crime data to uncover patterns, trends, and insights that can support law enforcement and policy planning. Using Python along with libraries such as Pandas and NumPy for data manipulation, and Matplotlib and Seaborn for visualization, the project involves a full data workflow from raw data ingestion and cleaning to generating actionable visual insights. The analysis covers crime occurrences across different regions and time periods, identifying hotspots and trends that can inform strategic planning and crime prevention efforts. All scripts for data processing and analysis are organized in the `scripts/` folder, while cleaned data and visual outputs are saved in the `output/` and `outputs/` directories. This project demonstrates practical skills in data analysis, visualization, and exploratory analytics, providing a clear, data-driven understanding of crime patterns.  
+
